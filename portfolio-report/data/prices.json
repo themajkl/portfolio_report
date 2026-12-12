@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T21:14:59Z",
-  "eurusd": 1.0787,
-  "cash_usd_total": 936.38,
-  "positions_value_usd": 25963.58,
-  "portfolio_total_usd": 26899.96,
-  "day_change_usd": 779.91,
-  "day_change_pct": 3.1,
-  "total_pl_pct": -0.61,
+  "generated_at_utc": "2026-12-12T19:58:13Z",
+  "eurusd": 1.0762,
+  "cash_usd_total": 935.25,
+  "positions_value_usd": 25956.07,
+  "portfolio_total_usd": 26891.33,
+  "day_change_usd": 775.46,
+  "day_change_pct": 3.08,
+  "total_pl_pct": -0.63,
   "positions": [
     {
       "ticker": "AVGO",
@@ -56,12 +56,12 @@
       "currency": "USD",
       "quantity": 3.41843972,
       "date": "2026-12-11",
-      "close": 125.46,
+      "close": 125.45,
       "prev_close": 131.62,
-      "change_pct": -4.68,
-      "value_usd": 428.88,
+      "change_pct": -4.69,
+      "value_usd": 428.84,
       "avg_buy_price": 147.39,
-      "pl_pct": -14.88,
+      "pl_pct": -14.89,
       "weight_pct": 1.59
     },
     {
@@ -84,13 +84,13 @@
       "currency": "USD",
       "quantity": 293.83125864,
       "date": "2026-12-11",
-      "close": 12.635,
+      "close": 12.62,
       "prev_close": 12.23,
-      "change_pct": 3.31,
-      "value_usd": 3712.56,
+      "change_pct": 3.19,
+      "value_usd": 3708.15,
       "avg_buy_price": 14.09,
-      "pl_pct": -10.33,
-      "weight_pct": 13.8
+      "pl_pct": -10.43,
+      "weight_pct": 13.79
     },
     {
       "ticker": "NFLX",
@@ -129,10 +129,10 @@
       "close": 29.19,
       "prev_close": 28.45,
       "change_pct": 2.6,
-      "value_usd": 1322.52,
+      "value_usd": 1319.39,
       "avg_buy_price": 31.7,
       "pl_pct": -7.92,
-      "weight_pct": 4.92
+      "weight_pct": 4.91
     },
     {
       "ticker": "BKNG",
@@ -160,7 +160,7 @@
       "value_usd": 3817.67,
       "avg_buy_price": 301.77,
       "pl_pct": 48.63,
-      "weight_pct": 14.19
+      "weight_pct": 14.2
     },
     {
       "ticker": "NVDA",
@@ -210,12 +210,12 @@
       "currency": "USD",
       "quantity": 6.8021984,
       "date": "2026-12-11",
-      "close": 58.78,
+      "close": 58.79,
       "prev_close": 58.59,
-      "change_pct": 0.32,
-      "value_usd": 399.83,
+      "change_pct": 0.34,
+      "value_usd": 399.9,
       "avg_buy_price": 59.0,
-      "pl_pct": -0.37,
+      "pl_pct": -0.36,
       "weight_pct": 1.49
     }
   ]
