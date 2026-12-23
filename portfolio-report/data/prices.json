@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-22T11:57:59Z",
-  "eurusd": 1.07,
-  "cash_usd_total": 932.52,
-  "positions_value_usd": 27701.66,
-  "portfolio_total_usd": 28634.18,
-  "day_change_usd": 69.11,
-  "day_change_pct": 0.25,
-  "total_pl_pct": 6.09,
+  "generated_at_utc": "2026-12-23T11:44:48Z",
+  "eurusd": 1.0683,
+  "cash_usd_total": 931.76,
+  "positions_value_usd": 27694.11,
+  "portfolio_total_usd": 28625.87,
+  "day_change_usd": 125.74,
+  "day_change_pct": 0.46,
+  "total_pl_pct": 6.07,
   "positions": [
     {
       "ticker": "VST",
@@ -23,20 +23,6 @@
       "weight_pct": 1.78
     },
     {
-      "ticker": "AIXA",
-      "company": "Aixtron SE",
-      "currency": "EUR",
-      "quantity": 42.0,
-      "date": "2026-12-22",
-      "close": 30.1,
-      "prev_close": 31.52,
-      "change_pct": -4.51,
-      "value_usd": 1352.66,
-      "avg_buy_price": 31.7,
-      "pl_pct": -5.05,
-      "weight_pct": 4.72
-    },
-    {
       "ticker": "AMAT",
       "company": "Applied Materials",
       "currency": "USD",
@@ -48,7 +34,7 @@
       "value_usd": 2060.22,
       "avg_buy_price": 308.34,
       "pl_pct": 3.05,
-      "weight_pct": 7.19
+      "weight_pct": 7.2
     },
     {
       "ticker": "GOOGL",
@@ -118,7 +104,7 @@
       "value_usd": 2088.65,
       "avg_buy_price": 227.59,
       "pl_pct": 18.47,
-      "weight_pct": 7.29
+      "weight_pct": 7.3
     },
     {
       "ticker": "ASML",
@@ -189,6 +175,20 @@
       "avg_buy_price": 14.09,
       "pl_pct": -8.66,
       "weight_pct": 13.21
+    },
+    {
+      "ticker": "AIXA",
+      "company": "Aixtron SE",
+      "currency": "EUR",
+      "quantity": 42.0,
+      "date": "2026-12-23",
+      "close": 29.98,
+      "prev_close": 30.14,
+      "change_pct": -0.53,
+      "value_usd": 1345.11,
+      "avg_buy_price": 31.7,
+      "pl_pct": -5.43,
+      "weight_pct": 4.7
     },
     {
       "ticker": "NVDA",
