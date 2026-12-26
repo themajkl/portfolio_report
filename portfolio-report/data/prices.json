@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-25T11:43:34Z",
-  "eurusd": 1.0716,
-  "cash_usd_total": 933.22,
-  "positions_value_usd": 27781.5,
-  "portfolio_total_usd": 28714.72,
-  "day_change_usd": 133.84,
+  "generated_at_utc": "2026-12-26T11:13:03Z",
+  "eurusd": 1.0675,
+  "cash_usd_total": 931.41,
+  "positions_value_usd": 27776.29,
+  "portfolio_total_usd": 28707.7,
+  "day_change_usd": 133.85,
   "day_change_pct": 0.48,
   "total_pl_pct": 6.39,
   "positions": [
@@ -104,7 +104,7 @@
       "value_usd": 3940.28,
       "avg_buy_price": 14.09,
       "pl_pct": -4.83,
-      "weight_pct": 13.72
+      "weight_pct": 13.73
     },
     {
       "ticker": "GOOGL",
@@ -146,7 +146,7 @@
       "value_usd": 3001.93,
       "avg_buy_price": 728.48,
       "pl_pct": 1.15,
-      "weight_pct": 10.45
+      "weight_pct": 10.46
     },
     {
       "ticker": "NVDA",
@@ -213,10 +213,10 @@
       "close": 30.12,
       "prev_close": 30.14,
       "change_pct": -0.07,
-      "value_usd": 1355.59,
+      "value_usd": 1350.38,
       "avg_buy_price": 31.7,
       "pl_pct": -4.98,
-      "weight_pct": 4.72
+      "weight_pct": 4.7
     }
   ]
 }
