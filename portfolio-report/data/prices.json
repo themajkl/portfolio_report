@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2027-01-01T13:04:49Z",
-  "eurusd": 1.0552,
-  "cash_usd_total": 926.01,
-  "positions_value_usd": 26946.19,
-  "portfolio_total_usd": 27872.19,
-  "day_change_usd": -194.82,
+  "generated_at_utc": "2027-01-02T11:41:33Z",
+  "eurusd": 1.0597,
+  "cash_usd_total": 928.0,
+  "positions_value_usd": 26952.06,
+  "portfolio_total_usd": 27880.06,
+  "day_change_usd": -194.74,
   "day_change_pct": -0.72,
-  "total_pl_pct": 3.28,
+  "total_pl_pct": 3.27,
   "positions": [
     {
       "ticker": "RR",
@@ -101,10 +101,10 @@
       "close": 30.87,
       "prev_close": 30.47,
       "change_pct": 1.31,
-      "value_usd": 1368.09,
+      "value_usd": 1373.96,
       "avg_buy_price": 31.7,
       "pl_pct": -2.62,
-      "weight_pct": 4.91
+      "weight_pct": 4.93
     },
     {
       "ticker": "BKNG",
@@ -132,7 +132,7 @@
       "value_usd": 3800.83,
       "avg_buy_price": 1179.74,
       "pl_pct": 14.8,
-      "weight_pct": 13.64
+      "weight_pct": 13.63
     },
     {
       "ticker": "AMZN",
@@ -188,7 +188,7 @@
       "value_usd": 2864.4,
       "avg_buy_price": 728.48,
       "pl_pct": -3.48,
-      "weight_pct": 10.28
+      "weight_pct": 10.27
     },
     {
       "ticker": "GOOGL",
